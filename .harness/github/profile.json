@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "profile": "github-repository",
+  "rulesPath": ".harness/skills/repository-rules/SKILL.md",
+  "checker": {
+    "id": "local-artifact-boundary",
+    "deniedPrefixes": [
+      ".nexum-dev/"
+    ],
+    "deniedBasenames": [
+      ".env",
+      ".env.local"
+    ],
+    "deniedTaskArtifacts": [
+      "transcript.json"
+    ],
+    "requiredChanges": [
+      {
+        "id": "migration-notes",
+        "whenUnder": "db/migrations",
+        "requireFile": "docs/migration-notes.md"
+      }
+    ]
+  },
+  "repository": "nexum-next/nexum-e2e-sandbox"
+}
