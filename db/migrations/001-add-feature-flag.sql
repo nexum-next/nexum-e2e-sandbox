@@ -1,0 +1,5 @@
+CREATE TABLE feature_flags (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL UNIQUE,
+    enabled BOOLEAN NOT NULL DEFAULT FALSE
+);
